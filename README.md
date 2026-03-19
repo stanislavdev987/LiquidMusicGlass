@@ -70,4 +70,4 @@ First release — a music player with Apple Liquid Glass UI for Android.
 
 ---
 
-**Requirements:** Android 8.0+ (API 26+), Android 13+ recommended for full Liquid Glass effects
+**Requirements:** Android 12.0+ (API 31+), Android 13+ recommended for full Liquid Glass effects
