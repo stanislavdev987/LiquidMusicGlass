@@ -105,4 +105,4 @@ All rights reserved.
 This repository is intended solely for distributing official application releases.  
 The source code is not included and is not licensed for public use.
 
-See the [LICENSE](LICENSE) file for the complete terms.
+See the [LICENSE](LICENSE.md) file for the complete terms.
